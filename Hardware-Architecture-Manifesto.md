@@ -14,6 +14,7 @@ Outline:
       * Compiled language, so fast
       * Strongly typed
       * Full stack Swift
+    
     Python:
       * Easy to use
       * Lots of documentation
@@ -21,6 +22,7 @@ Outline:
     Swift:
       * Little documentation
       * No Swift 4 support
+    
     Python:
       * Interpreted language
       * Too mainstream
