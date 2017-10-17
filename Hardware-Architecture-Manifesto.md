@@ -9,7 +9,7 @@ Outline:
 
       * Fully fledged Linux box
       * 
-    * Cons
+   * Cons
 
   * (Choice of programming language)
     * Pros
