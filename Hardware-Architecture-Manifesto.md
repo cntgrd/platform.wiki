@@ -25,4 +25,6 @@ Outline:
     * Cost
     * Utility
     * Consumer want/need
+  * Cost
+
 
