@@ -36,7 +36,7 @@ Here is a list of proposed sensors:
 - Anemometer
 - Pluviometer
 - [Barometer](https://www.sparkfun.com/products/9602) (Roughly $5)
-- Air Quality
+- [Air Quality](https://www.mouser.com/ProductDetail/ams/CCS811B-JOPD500/?qs=sGAEpiMZZMtWSrBd5SaE4KIbT1yLGXllmotC4rT5S8UVcq9iKeQ2%2fA%3d%3d) ($10, SMD, >5y life)
 - ...
 
 The minimum for the core unit should be at least a thermometer and barometer.
