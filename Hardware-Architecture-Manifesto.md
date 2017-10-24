@@ -1,66 +1,31 @@
-```WIP```
+# Core Unit
+The core unit is the heart and soul of the Centigrade weather station. It houses a compute unit, and some base sensors in a weather-resistant package that also allows for collecting accurate weather data.
 
-Outline:
-* Core unit
-  * Choice of platform
-    * Pros
+## Compute unit
+We will use a Raspberry Pi Zero W as our compute unit. First of all, it is a very cost-effective solution at $10. It also includes onboard Wi-Fi and Bluetooth, meaning that we don't need to purchase additional hardware for network connectivity. It is also a full-fledged Linux box, making it easier to program and debug since it is a more familiar environment for our developers. This also means that we don't need to have a separate micro-controller for firmware upgrades, because our firmware will simply be an executable instead of needing to be flashed. Furthermore, Raspberry Pi has an extensive and active community, making it easy to find existing solutions to improve upon.
 
-    Raspberry Pi:
+There are disadvantages to using a Raspberry Pi, however. Their supply is limited, so setting up a supply chain of weather stations down the line will be challenging. Another disadvantage is that as a Linux computer, it has the overhead of running an operating system instead of just running flashed-on firmware.
 
-      * Fully fledged Linux box
-      * 
+## Programming Language
+Even though this is a firmware problem, the choice of programming language concerns hardware as well. We'll focus on Python and Swift as our two contenders.
 
-    * Cons
+Python is a very simple to use language. It also has extensive support from the Raspberry Pi community, meaning that many libraries exist for interfacing with hardware, and they are easy to use. On the downside, it is an interpreted language, adding overhead and slowing down execution speed.
 
-  * (Choice of programming language)
-    * Pros
+Swift is a compiled language, which makes for blazing fast code. It is also strongly typed, reducing unexpected behavior and making the codebase easier to understand. Using Swift as a firmware language is also a good option because we are also using it for our backend and frontend, making for a codebase that all our developers can understand and contribute to. The issues with Swift are lack of community support, where the only mainstream library for IO operations is poorly documented and seems to have iffy support for hardware interrupts. Additionally, there is no support for Swift 4, the latest version of the language.
 
-    Swift:
+Ultimately, this decision is up to the firmware lead, but it is important to know how the choice of language affects interfacing with the hardware.
 
-      * Compiled language, so fast
-      * Strongly typed
-      * Full stack Swift
-    
-    Python:
+# Peripherals
+Our weather station needs to support external sensors as well, so that the users can have the feeling of being able to tinker with their setup, have fine-grain control over the data they are gathering, and have control over how much money they are spending on peripherals.
 
-      * Easy to use
-      * Lots of documentation
+## Simple vs. Smart Sensors
+We have 2 options for sensor design: simple and smart. A simple sensor is one that has no microcontroller on it, meaning that the core unit is directly in charge of polling data from it. While this is a faster and simpler option, it also makes for a less modular unit, since each sensor may use different communication protocols and have different APIs. It also makes hot-swapping the sensors more challenging.
 
-    * Cons
+A smart sensor will have an onboard microcontroller. This will abstract away polling for data, since we can provide a unified API for polling sensors. It also makes hot-swapping sensors easier. Additionally, this can reduce the number of IO pins needed from the RPi by using a simple network protocol over fewer wires. Plug-and-Play will also be easier because the sensors can announce themselves to the core unit with their funciton.
 
-    Swift:
+Ultimately, going with smart sensors seems like the right choice because they reduce the load on the firmware developer and make the IO code simpler.
 
-      * Little documentation
-      * No Swift 4 support
-    
-    Python:
+## Network Protocol
+Each smart sensor will be a network device connected to the core unit. They can announce themselves with a simple SYN/ACK sequence followed by their type. (todo: further research into network protocols)
 
-      * Interpreted language
-      * Too mainstream
-
-  * Choice of core sensors
-    * Why?
-  * Cost
-
-* Peripherals
-  * Simple sensor or smart sensor?
-    * Simple pros and cons
-    Simple: Cheaper, but harder to plug and play
-    * Smart pros and cons
-    Smart: Easier to plug and play by defining a high level protocol, but require more hardware and firmware.
-    * Ultimate decision
-  * Networking protocol
-    * Existing protocols
-    I2C
-    1-Wire
-    SPI
-    * Plug and play
-    How to detect new devices?
-    * Ultimate decision
-  * What sensors?
-    * Cost
-    * Utility
-    * Consumer want/need
-  * Cost
-
-
+## Sensors
