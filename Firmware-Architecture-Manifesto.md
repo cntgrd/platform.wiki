@@ -1,6 +1,6 @@
 # Outline
 - Architecture
- - How the firmware intends to connect to the internet(http://blog.lxx1.com/2525)
+ -- How the firmware intends to connect to the internet(http://blog.lxx1.com/2525)
  - Communicate with the back end
  - Relay data to the mobile app
 - Determinations of programming language / framework / libraries
