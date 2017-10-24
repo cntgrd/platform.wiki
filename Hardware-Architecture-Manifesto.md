@@ -29,3 +29,10 @@ Ultimately, going with smart sensors seems like the right choice because they re
 Each smart sensor will be a network device connected to the core unit. They can announce themselves with a simple SYN/ACK sequence followed by their type. (todo: further research into network protocols)
 
 ## Sensors
+Here is a list of proposed sensors:
+- Thermometer
+- Anemometer
+- Pluviometer
+- Barometer
+- Air Quality
+- ...
