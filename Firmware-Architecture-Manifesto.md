@@ -1,5 +1,5 @@
 # Architecture
- 1. How the firmware intends to connect to the internet(http://blog.lxx1.com/2525)
+ 1. How the firmware intends to connect to the internet
  2. Communicate with the back end(https://openweathermap.org/api). We are going to use both weather information from national weather service and our weather station.
 
  3. Relay data to the mobile app
