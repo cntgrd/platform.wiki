@@ -30,10 +30,10 @@ Each smart sensor will be a network device connected to the core unit. They can 
 
 ## Sensors
 Here is a list of proposed sensors:
-- [Thermometer] (https://www.sparkfun.com/products/245) (Roughly $4) 
+- [Thermometer](https://www.sparkfun.com/products/245) (Roughly $4) 
 - Anemometer
 - Pluviometer
-- [Barometer] (https://www.sparkfun.com/products/9602) (Roughly $5)
+- [Barometer](https://www.sparkfun.com/products/9602) (Roughly $5)
 - Air Quality
 - ...
 
