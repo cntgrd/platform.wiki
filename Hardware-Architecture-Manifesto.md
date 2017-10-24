@@ -36,3 +36,5 @@ Here is a list of proposed sensors:
 - Barometer
 - Air Quality
 - ...
+
+The minimum for the core unit should be at least a thermometer and barometer.
