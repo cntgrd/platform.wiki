@@ -7,6 +7,9 @@
  1. Swift
  2. TBD
  3. SwiftyGPIO(https://github.com/uraimo/SwiftyGPIO)
-- Handling the asynchronous environment of the hardware
+# Handling the asynchronous environment of the hardware
+ (https://www.twilio.com/blog/2017/03/promises-in-swift-writing-cleaner-asynchronous-code-using-promisekit.html
 - A battle plan for making the code platform-independent to allow for testing on Travis(https://travis-ci.org/), on x86 platforms, and on ARM platforms
+
+
 
