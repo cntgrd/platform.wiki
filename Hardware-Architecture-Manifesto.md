@@ -39,5 +39,6 @@ Here is a list of proposed sensors:
 - [Air Quality](https://www.mouser.com/ProductDetail/ams/CCS811B-JOPD500/?qs=sGAEpiMZZMtWSrBd5SaE4KIbT1yLGXllmotC4rT5S8UVcq9iKeQ2%2fA%3d%3d) ($10, SMD, >5y life)
 - ...
 
-The minimum for the core unit should be at least a thermometer and barometer.
+The minimum for the core unit should be at least a thermometer and barometer. Since air quality sensors are also solid-state single-chip sensors, it can also be a part of the core. Excluding additional hardware like resistors and capacitors, the total sensor cost for the core unit with these 3 sensors can be as low as $14 if purchasing small amounts of sensors.
 
+Since anemometers and pluviometers aren't solid-state sensors, it is a tossup whether or not to ship them as part of the core unit. From a mechanical standpoint, if the larger components aren't part of the core unit, there needs to be some sort of universal attachment system to make it easy to connect them. If they are part of the core unit, the challenge becomes finding or making low-cost sensors to keep the core unit from being too pricy (and to maintain profit margins).
