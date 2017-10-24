@@ -1,9 +1,9 @@
 # Outline
-- Architecture
+# Architecture
  1. How the firmware intends to connect to the internet(http://blog.lxx1.com/2525)
  2. Communicate with the back end(https://openweathermap.org/api)
  3. Relay data to the mobile app
-- Determinations of programming language / framework / libraries
+# Programming Language / Framework / Libraries
  1. Swift
  2. TBD
  3. SwiftyGPIO(https://github.com/uraimo/SwiftyGPIO)
