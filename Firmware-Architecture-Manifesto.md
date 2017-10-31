@@ -3,9 +3,8 @@
 
  3. Relay data to the mobile app
 # Programming Language / Framework / Libraries
- 1. Swift/Python
- 2. TBD(https://developer.apple.com/library/content/documentation/MacOSX/Conceptual/BPFrameworks/Frameworks.html)
-bluetooth, wifi, JSON, (https://github.com/armadsen/ORSSerialPort)
+ 1. Python, because Python has advantage over Swift with its community support. And Python has more powerful and documented GPIO pin control libraries.
+ 2. TBD
  3. SwiftyGPIO(https://github.com/uraimo/SwiftyGPIO)
 # Handling the asynchronous environment of the hardware
  (https://www.twilio.com/blog/2017/03/promises-in-swift-writing-cleaner-asynchronous-code-using-promisekit.html)
