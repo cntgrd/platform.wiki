@@ -5,7 +5,7 @@
 # Programming Language / Framework / Libraries
  1. Python, because Python has advantage over Swift with its community support. And Python has more powerful and documented GPIO pin control libraries.
  2. TBD
- 3. SwiftyGPIO(https://github.com/uraimo/SwiftyGPIO)
+ 3. GPIO
 # Handling the asynchronous environment of the hardware
  (https://www.twilio.com/blog/2017/03/promises-in-swift-writing-cleaner-asynchronous-code-using-promisekit.html)
 # Code platform-independent
