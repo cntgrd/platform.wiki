@@ -37,7 +37,7 @@ Here is a list of proposed sensors:
 - Pluviometer
 - [Barometer](https://www.sparkfun.com/products/9602) (Roughly $5)
 - [Air Quality](https://www.mouser.com/ProductDetail/ams/CCS811B-JOPD500/?qs=sGAEpiMZZMtWSrBd5SaE4KIbT1yLGXllmotC4rT5S8UVcq9iKeQ2%2fA%3d%3d) ($10, SMD, >5y life)
-- ...
+- [More air quality](https://www.dfrobot.com/product-1272.html)
 
 The minimum for the core unit should be at least a thermometer and barometer. Since air quality sensors are also solid-state single-chip sensors, it can also be a part of the core. Excluding additional hardware like resistors and capacitors, the total sensor cost for the core unit with these 3 sensors can be as low as $14 if purchasing small amounts of sensors.
 
